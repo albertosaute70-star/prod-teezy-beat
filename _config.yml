@@ -1,0 +1,23 @@
+title: Prod Teezy on the Track
+description: Blog sobre produção de música e beats
+theme: minima
+
+# Owner
+author:
+  name: Prod Teezy
+  email: your-email@example.com
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+# URL settings
+baseurl: ""
+url: "https://albertosaute70-star.github.io/prod-teezy-beat"
+
+# Collections
+collections:
+  posts:
+    output: true
+    permalink: /blog/:year/:month/:day/:slug/
